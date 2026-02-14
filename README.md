@@ -2,6 +2,21 @@
 
 An interactive Angular application that allows users to explore countries on a world map and view detailed country information dynamically.
 
+## 🎥 Demo
+
+![World Map Demo](screenshots/world-map-demo.gif)
+
+## 📸 Screenshots
+
+### Overview
+![Overview](screenshots/screenshot-overview.jpg)
+
+### Country Interaction — Germany
+![Germany](screenshots/screenshot-country-germany.jpg)
+
+### Country Interaction — USA
+![USA](screenshots/screenshot-country-usa.jpg)
+
 ## 🚀 Features
 
 - Interactive SVG world map with clickable countries  
