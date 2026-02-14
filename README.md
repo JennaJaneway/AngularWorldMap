@@ -1,27 +1,31 @@
-# Map2
+# Angular Interactive World Map
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.2.3.
+An interactive Angular application that allows users to explore countries on a world map and view detailed country information dynamically.
 
-## Development server
+## 🚀 Features
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+- Interactive SVG world map with clickable countries  
+- Dynamic country information display  
+- Color highlighting for visual feedback  
+- Responsive Angular component architecture  
+- Clean, user-friendly interface  
 
-## Code scaffolding
+## 🛠️ Tech Stack
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+- Angular 17
+- TypeScript
+- HTML5 / CSS3
+- SVG graphics
 
-## Build
+## ▶️ Running the Application
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+### Prerequisites
 
-## Running unit tests
+- Node.js installed
+- Angular CLI (optional — project can run with npx)
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+### Install dependencies
 
-## Running end-to-end tests
+```bash
+npm install
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
-
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
